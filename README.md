@@ -1,3 +1,3 @@
-## Hi I'm Valens DABAGIRE.
-I'm a learning & creating.
+## Hi I'm Valens
+I'm probably working on something ... 
 
